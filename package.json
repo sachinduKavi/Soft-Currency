@@ -1,0 +1,26 @@
+{
+  "name": "soft_currency",
+  "version": "1.0.0",
+  "description": "Convert a base currency to one or many target currencies using exchangerate-api.com, with built-in rate caching.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "currency",
+    "currency-converter",
+    "exchange-rate",
+    "forex",
+    "money",
+    "conversion"
+  ],
+  "author": "Soft Detroits",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  }
+}
